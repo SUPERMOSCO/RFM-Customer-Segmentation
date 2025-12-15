@@ -1,0 +1,23 @@
+# 1. Navigate to project
+cd C:\Users\HP\OneDrive\Desktop\BANK_TRUST_APP
+
+# Removing any previous comits, not to be used everytime, only used it because I want to show from scratch.
+rmdir /s /q.git
+
+# Configure git
+git config --global user.name "SUPERMOSCO"
+git config --global user.email "odiasemoses21@gmail.com"
+
+# 4. initialize repository
+git init
+
+# Add and commit
+git add
+git commit -m "initial commit: RFM-Customer Segmentation"
+
+# Add remote
+git remote add origin https://github.com/SUPERMOSCO/RFM-Customer-Segmentation.git
+
+# Rename branch and push
+git branch -M main
+git push -u origin main
